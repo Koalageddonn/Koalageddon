@@ -16,7 +16,7 @@ Check out tutorials and setup instructions in our [Guides & Blog](https://koalag
 
 ---
 
-## 🗜 Project Overview
+##  Project Overview
 
 ###  Common
 Shared library containing the core functions used across modules (e.g., configuration and logging utilities).
